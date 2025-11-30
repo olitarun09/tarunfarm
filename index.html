@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="landing-page" class="page active">
+        <h1>☀️Welcome to the Quiz!🌻 </h1>
+        <p>This quiz contains 15 questions which will be testing your knowledge of HTML, CSS and javascript.</p>
+        <button onclick="startQuiz()">Start Quiz</button>
+    </div>
+
+    <div id="quiz-page" class="page hidden" >
+        <h2 id="question-number">Question X of 15</h2>
+        <div id="question-text"></div>
+        <div id="options-container" class="options">
+            </div>
+        <button id="next-button" disabled>Next Question</button>
+        <p id="error-message" style="color: red;"></p>
+    </div>
+
+    <div id="result-page" class="page hidden">
+        <h1>Quiz Results 🏆</h1>
+        <p>Obtained Marks: <span id="marks"></span></p>
+        <p>Total Correct Answers: <span id="correct-count"></span></p>
+        <p>Total Incorrect Answers: <span id="incorrect-count"></span></p>
+
+        <h2>Review Answers</h2>
+        <div id="review-container">
+            </div>
+
+        <button onclick="window.location.reload()">Start Again</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

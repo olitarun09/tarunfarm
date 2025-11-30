@@ -1,0 +1,604 @@
+/* --- 1. CSS VARIABLES SETUP (Easier to manage Light/Dark mode later) --- */
+:root {
+    --bg-color: #FFF9E6;             /* Warm pale yellow background */
+    --surface-color: #FFFFFF;        /* Clean bright white content box */
+    --primary-color: #F4C430;        /* Rich sunflower gold */
+    --secondary-color: #4BA3F2;      /* Bright cheerful sky-blue */
+    --text-color: #4A3B00;           /* Sunflower seed dark brown */
+    --heading-color: #D18B00;        /* Deep golden orange */
+    --border-color: #E8D28C;         /* Soft gold border */
+    --input-bg-color: #FFF4C7;       /* Light buttery yellow for inputs */
+    --hover-bg-color: #FFEFA3;       /* Warm yellow hover */
+    --correct-color: #4CAF50;
+    --incorrect-color: #D9534F;
+}
+
+/* --- GLOBAL STYLES --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- PAGE CONTAINER --- */
+.page {
+    width: 90%;
+    max-width: 650px;
+    padding: 30px;
+    background: var(--surface-color);
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(255, 197, 70, 0.4); /* warm golden glow */
+    text-align: center;
+    border: 1px solid var(--border-color);
+}
+
+.hidden {
+    display: none;
+}
+
+/* --- TYPOGRAPHY & HEADINGS --- */
+h1 {
+    color: var(--heading-color);
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+h2 {
+    color: var(--secondary-color);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-top: 25px;
+}
+
+/* --- BUTTON STYLING --- */
+button {
+    padding: 14px 30px;
+    margin: 20px 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: var(--primary-color);
+    color: #3C2F00; /* deep brown text for contrast */
+    border: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+button:hover:not(:disabled) {
+    background-color: #E0A800; /* deeper sunflower shade */
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(244, 196, 48, 0.45);
+}
+
+button:disabled {
+    background-color: #EDDCA9;
+    color: #A89768;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* --- OPTIONS STYLING --- */
+.options {
+    text-align: left;
+    margin: 30px 0;
+}
+
+.option-item {
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+    padding: 18px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background-color: var(--input-bg-color);
+    transition: background-color 0.2s, border-color 0.2s;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(255, 210, 90, 0.2);
+}
+
+.option-item:hover {
+    background-color: var(--hover-bg-color);
+    border-color: var(--secondary-color);
+}
+
+/* Styled radio buttons */
+.option-item input[type="radio"] {
+    margin-right: 15px;
+    transform: scale(1.5);
+    accent-color: var(--secondary-color);
+}
+
+/* Highlight selected option */
+.option-item input[type="radio"]:checked + label {
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+/* --- RESULT REVIEW STYLING --- */
+.review-item {
+    text-align: left;/* --- 1. CSS VARIABLES SETUP (Easier to manage Light/Dark mode later) --- */
+:root {
+    --bg-color: #FFF9E6;             /* Warm pale yellow background */
+    --surface-color: #FFFFFF;        /* Clean bright white content box */
+    --primary-color: #F4C430;        /* Rich sunflower gold */
+    --secondary-color: #4BA3F2;      /* Bright cheerful sky-blue */
+    --text-color: #4A3B00;           /* Sunflower seed dark brown */
+    --heading-color: #D18B00;        /* Deep golden orange */
+    --border-color: #E8D28C;         /* Soft gold border */
+    --input-bg-color: #FFF4C7;       /* Light buttery yellow for inputs */
+    --hover-bg-color: #FFEFA3;       /* Warm yellow hover */
+    --correct-color: #4CAF50;
+    --incorrect-color: #D9534F;
+}
+
+/* --- GLOBAL STYLES --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- PAGE CONTAINER --- */
+.page {
+    width: 90%;
+    max-width: 650px;
+    padding: 30px;
+    background: var(--surface-color);
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(255, 197, 70, 0.4); /* warm golden glow */
+    text-align: center;
+    border: 1px solid var(--border-color);
+}
+
+.hidden {
+    display: none;
+}
+
+/* --- TYPOGRAPHY & HEADINGS --- */
+h1 {
+    color: var(--heading-color);
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+h2 {
+    color: var(--secondary-color);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-top: 25px;
+}
+
+/* --- BUTTON STYLING --- */
+button {
+    padding: 14px 30px;
+    margin: 20px 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: var(--primary-color);
+    color: #3C2F00; /* deep brown text for contrast */
+    border: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+button:hover:not(:disabled) {
+    background-color: #E0A800; /* deeper sunflower shade */
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(244, 196, 48, 0.45);
+}
+
+button:disabled {
+    background-color: #EDDCA9;
+    color: #A89768;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* --- OPTIONS STYLING --- */
+.options {
+    text-align: left;
+    margin: 30px 0;
+}
+
+.option-item {
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+    padding: 18px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background-color: var(--input-bg-color);
+    transition: background-color 0.2s, border-color 0.2s;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(255, 210, 90, 0.2);
+}
+
+.option-item:hover {
+    background-color: var(--hover-bg-color);
+    border-color: var(--secondary-color);
+}
+
+/* Styled radio buttons */
+.option-item input[type="radio"] {
+    margin-right: 15px;
+    transform: scale(1.5);
+    accent-color: var(--secondary-color);
+}
+
+/* Highlight selected option */
+.option-item input[type="radio"]:checked + label {
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+/* --- RESULT REVIEW STYLING --- */
+.review-item {
+    text-align: left;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: #FFF7D7; /* soft warm pastel yellow */
+}
+
+.correct-status {
+    color: var(--correct-color);
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.incorrect-status {
+    color: var(--incorrect-color);
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+#review-container hr {
+    border: 0;
+    height: 1px;
+    background-color: var(--border-color);
+    margin: 15px 0;
+}
+/* --- 1. CSS VARIABLES SETUP (Easier to manage Light/Dark mode later) --- */
+:root {
+    --bg-color: #FFF9E6;             /* Warm pale yellow background */
+    --surface-color: #FFFFFF;        /* Clean bright white content box */
+    --primary-color: #F4C430;        /* Rich sunflower gold */
+    --secondary-color: #4BA3F2;      /* Bright cheerful sky-blue */
+    --text-color: #4A3B00;           /* Sunflower seed dark brown */
+    --heading-color: #D18B00;        /* Deep golden orange */
+    --border-color: #E8D28C;         /* Soft gold border */
+    --input-bg-color: #FFF4C7;       /* Light buttery yellow for inputs */
+    --hover-bg-color: #FFEFA3;       /* Warm yellow hover */
+    --correct-color: #4CAF50;
+    --incorrect-color: #D9534F;
+}
+
+/* --- GLOBAL STYLES --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- PAGE CONTAINER --- */
+.page {
+    width: 90%;
+    max-width: 650px;
+    padding: 30px;
+    background: var(--surface-color);
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(255, 197, 70, 0.4); /* warm golden glow */
+    text-align: center;
+    border: 1px solid var(--border-color);
+}
+
+.hidden {
+    display: none;
+}
+
+/* --- TYPOGRAPHY & HEADINGS --- */
+h1 {
+    color: var(--heading-color);
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+h2 {
+    color: var(--secondary-color);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-top: 25px;
+}
+
+/* --- BUTTON STYLING --- */
+button {
+    padding: 14px 30px;
+    margin: 20px 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: var(--primary-color);
+    color: #3C2F00; /* deep brown text for contrast */
+    border: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+button:hover:not(:disabled) {
+    background-color: #E0A800; /* deeper sunflower shade */
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(244, 196, 48, 0.45);
+}
+
+button:disabled {
+    background-color: #EDDCA9;
+    color: #A89768;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* --- OPTIONS STYLING --- */
+.options {
+    text-align: left;
+    margin: 30px 0;
+}
+
+.option-item {
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+    padding: 18px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background-color: var(--input-bg-color);
+    transition: background-color 0.2s, border-color 0.2s;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(255, 210, 90, 0.2);
+}
+
+.option-item:hover {
+    background-color: var(--hover-bg-color);
+    border-color: var(--secondary-color);
+}
+
+/* Styled radio buttons */
+.option-item input[type="radio"] {
+    margin-right: 15px;
+    transform: scale(1.5);
+    accent-color: var(--secondary-color);
+}
+
+/* Highlight selected option */
+.option-item input[type="radio"]:checked + label {
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+/* --- RESULT REVIEW STYLING --- */
+.review-item {
+    text-align: left;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: #FFF7D7; /* soft warm pastel yellow */
+}
+
+.correct-status {
+    color: var(--correct-color);
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.incorrect-status {
+    color: var(--incorrect-color);
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+#review-container hr {
+    border: 0;
+    height: 1px;
+    background-color: var(--border-color);
+    margin: 15px 0;
+}
+/* --- 1. CSS VARIABLES SETUP (Easier to manage Light/Dark mode later) --- */
+:root {
+    --bg-color: #FFF9E6;             /* Warm pale yellow background */
+    --surface-color: #FFFFFF;        /* Clean bright white content box */
+    --primary-color: #F4C430;        /* Rich sunflower gold */
+    --secondary-color: #4BA3F2;      /* Bright cheerful sky-blue */
+    --text-color: #4A3B00;           /* Sunflower seed dark brown */
+    --heading-color: #D18B00;        /* Deep golden orange */
+    --border-color: #E8D28C;         /* Soft gold border */
+    --input-bg-color: #FFF4C7;       /* Light buttery yellow for inputs */
+    --hover-bg-color: #FFEFA3;       /* Warm yellow hover */
+    --correct-color: #4CAF50;
+    --incorrect-color: #D9534F;
+}
+
+/* --- GLOBAL STYLES --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- PAGE CONTAINER --- */
+.page {
+    width: 90%;
+    max-width: 650px;
+    padding: 30px;
+    background: var(--surface-color);
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(255, 197, 70, 0.4); /* warm golden glow */
+    text-align: center;
+    border: 1px solid var(--border-color);
+}
+
+.hidden {
+    display: none;
+}
+
+/* --- TYPOGRAPHY & HEADINGS --- */
+h1 {
+    color: var(--heading-color);
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+h2 {
+    color: var(--secondary-color);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-top: 25px;
+}
+
+/* --- BUTTON STYLING --- */
+button {
+    padding: 14px 30px;
+    margin: 20px 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: var(--primary-color);
+    color: #3C2F00; /* deep brown text for contrast */
+    border: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+button:hover:not(:disabled) {
+    background-color: #E0A800; /* deeper sunflower shade */
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(244, 196, 48, 0.45);
+}
+
+button:disabled {
+    background-color: #EDDCA9;
+    color: #A89768;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* --- OPTIONS STYLING --- */
+.options {
+    text-align: left;
+    margin: 30px 0;
+}
+
+.option-item {
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+    padding: 18px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background-color: var(--input-bg-color);
+    transition: background-color 0.2s, border-color 0.2s;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(255, 210, 90, 0.2);
+}
+
+.option-item:hover {
+    background-color: var(--hover-bg-color);
+    border-color: var(--secondary-color);
+}
+
+/* Styled radio buttons */
+.option-item input[type="radio"] {
+    margin-right: 15px;
+    transform: scale(1.5);
+    accent-color: var(--secondary-color);
+}
+
+/* Highlight selected option */
+.option-item input[type="radio"]:checked + label {
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+/* --- RESULT REVIEW STYLING --- */
+.review-item {
+    text-align: left;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: #FFF7D7; /* soft warm pastel yellow */
+}
+
+.correct-status {
+    color: var(--correct-color);
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.incorrect-status {
+    color: var(--incorrect-color);
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+#review-container hr {
+    border: 0;
+    height: 1px;
+    background-color: var(--border-color);
+    margin: 15px 0;
+}
+
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: #FFF7D7; /* soft warm pastel yellow */
+}
+
+.correct-status {
+    color: var(--correct-color);
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.incorrect-status {
+    color: var(--incorrect-color);
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+#review-container hr {
+    border: 0;
+    height: 1px;
+    background-color: var(--border-color);
+    margin: 15px 0;
+}
